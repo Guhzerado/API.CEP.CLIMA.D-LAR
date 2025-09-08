@@ -1,0 +1,54 @@
+/* style.css */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff; /* vermelho mais claro no fundo */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #990000; /* vermelho escuro no topo */
+    color: rgb(0, 0, 0);
+    padding: 15px 0;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.3);
+}
+
+section {
+    background: rgb(196, 0, 0);
+    width: 180px; 
+    padding: 12px;
+    margin: 12px auto;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease;
+    text-align: center;
+}
+
+section:hover {
+    transform: scale(1.05);
+}
+
+p {
+    margin: 6px 0;
+    font-size: 1em;
+    color: #000000;
+}
+
+#valorMaximo {
+    color: #000000; /* vermelho */
+    font-weight: bold;
+}
+
+#valorAtual {
+    color: #000000; /* azul */
+    font-weight: bold;
+}
+
+#valorMinimo {
+    color: #000000; /* verde */
+    font-weight: bold;
+}
